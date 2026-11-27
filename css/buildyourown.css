@@ -84,7 +84,7 @@ p{margin:0}
   background:radial-gradient(circle at 32% 28%,#fff,var(--sky) 55%,#6fb9c4);
   box-shadow:inset 0 -2px 3px #ffffff80, 0 2px 6px #00000022;
 }
-.main-nav{display:flex;gap:70px;font-size:16px;font-weight:600}
+.main-nav{display:flex;gap:26px;font-size:13px;font-weight:600}
 .main-nav a{opacity:.7;transition:opacity .2s}
 .main-nav a:hover{opacity:1}
 .cta{
@@ -151,8 +151,8 @@ main>section{padding:150px 7vw 100px}
   transition:transform .25s cubic-bezier(.34,1.56,.64,1);
 }
 .toggle-switch.is-active .toggle-knob{transform:translateX(20px)}
-.toggle-copy strong{display:block;font-size:13px;font-weight:700}
-.toggle-copy small{display:block;margin-top:2px;font-family:"Space Mono",monospace;font-size:10px;color:#9fb3ba}
+.toggle-copy strong{display:block;font-size:14px;font-weight:700;color:#f5f9fa}
+.toggle-copy small{display:block;margin-top:2px;font-family:"Space Mono",monospace;font-size:11px;color:#c1ced5}
 
 /* quote machine */
 .quote-machine{
@@ -1485,7 +1485,7 @@ main>section{padding:150px 7vw 100px}
 }
 
 
-/* ADD-ON DURATION OPTIONS */
+/* ADD-ON OPTIONS */
 
 .service-item { display: flex; flex-direction: column; }
 .service-item .toggle-switch { position: relative; z-index: 1; }
@@ -1508,11 +1508,11 @@ main>section{padding:150px 7vw 100px}
 .duration-chip {
   padding: 9px 14px;
   border-radius: 999px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   background: #ffffff12;
   border: 1px solid #ffffff22;
-  color: #a9b7c0;
+  color: #d5e0e8;
   cursor: pointer;
   transition: background .2s, color .2s, transform .15s;
 }
@@ -1522,7 +1522,7 @@ main>section{padding:150px 7vw 100px}
 
 .duration-hours .hours-readout strong { font-size: 18px; }
 
-/* Horizontal soundboard fader (hours sliders) */
+/* soundboard fader */
 
 .snd-regulator-context {
   display: flex;
@@ -1592,7 +1592,6 @@ main>section{padding:150px 7vw 100px}
   outline-offset: 6px;
 }
 
-/* Knob: WebKit */
 .snd-regulator-context .snd-audio-fader::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
@@ -1624,7 +1623,6 @@ main>section{padding:150px 7vw 100px}
   transform: scale(1.05);
 }
 
-/* Knob: Firefox */
 .snd-regulator-context .snd-audio-fader::-moz-range-thumb {
   width: 36px;
   height: 24px;
