@@ -2550,7 +2550,7 @@ main>section{padding:150px 7vw 100px}
     justify-content: center;
     align-items: center;
     display:flex;
-    background: radial-gradient(circle at 30% 25%,#fff,#517276 55%,#7cc2d6), radial-gradient(circle,#ffffff80 32%,transparent 34%);
+    background: #4a7987;
 }
 
 
