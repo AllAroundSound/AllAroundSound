@@ -109,6 +109,7 @@ main>section{padding:150px 7vw 100px}
     linear-gradient(165deg,var(--deep-a),var(--deep-b));
   color:#fff;
 }
+.build>.section-head,.build>.mixer{width:100%;max-width:760px;margin-left:auto;margin-right:auto}
 .mixer{max-width:760px;display:flex;flex-direction:column;gap:34px}
 .mixer-block{display:flex;flex-direction:column;gap:14px}
 .mixer-label{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.08em;color:#9fb3ba;text-transform:uppercase}
