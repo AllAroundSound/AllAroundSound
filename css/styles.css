@@ -2715,8 +2715,8 @@ main>section{padding:150px 7vw 100px}
   }
   .deck-graphic,.deck-graphic2{
     display:grid;
-    width:clamp(84px,27vw,108px);
-    height:clamp(84px,27vw,108px);
+    width:clamp(78px,24vw,96px);
+    height:clamp(78px,24vw,96px);
   }
   .deck-ring{width:36px;height:36px}
   .deck-arm{width:46px;height:3px}
@@ -2726,10 +2726,10 @@ main>section{padding:150px 7vw 100px}
     display:block;
     top:calc(50% + 6px);
     bottom:auto;
-    transform:scale(.35);
+    transform:scale(.38);
   }
-  .speaker{right:clamp(-12px,-3vw,-8px);transform-origin:top right}
-  .speaker2{left:clamp(-12px,-3vw,-8px);transform-origin:top left}
+  .speaker{right:clamp(-16px,-4vw,-10px);transform-origin:top right}
+  .speaker2{left:clamp(-16px,-4vw,-10px);transform-origin:top left}
   .orb-a,.orb-c{width:clamp(64px,18vw,92px);height:clamp(64px,18vw,92px)}
   .orb-a{left:2%;top:8%}
   .orb-b,.orb-d{width:clamp(38px,11vw,60px);height:clamp(38px,11vw,60px)}
@@ -2750,11 +2750,11 @@ main>section{padding:150px 7vw 100px}
 }
 
 @media(min-width:401px) and (max-width:500px){
-  .speaker,.speaker2{transform:scale(.4)}
+  .speaker,.speaker2{transform:scale(.43)}
 }
 
 @media(min-width:501px) and (max-width:600px){
-  .speaker,.speaker2{transform:scale(.48)}
+  .speaker,.speaker2{transform:scale(.51)}
 }
 
 @media(min-width:601px) and (max-width:960px){
