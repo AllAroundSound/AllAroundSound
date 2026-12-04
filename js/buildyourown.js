@@ -176,7 +176,7 @@ if (spinBtn && hoursRange && quoteReel && quoteMachine) {
   // Pricing model
   const PRICES = {
     //           2h    3h    4h    5h    6h    7h    8h    9h    10h
-    lighting:    [150,  150,  150,  150,  150,  250,  250,  250,  250],
+    lighting:    [150,  150,  150,  150,  150,  150,  150,  150,  150],
     photobooth:  [500,  650,  800,  900, 1000, 1100, 1200, 1400, 1600],
     karaoke:     [200,  300,  400,  500,  600,  700,  800,  900, 1000],
     photography: [700,  950,  1250,  1500, 1750, 2000, 2250, 2500, 2750],
