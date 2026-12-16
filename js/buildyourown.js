@@ -193,7 +193,7 @@ if (spinBtn && hoursRange && quoteReel && quoteMachine) {
     // Corporate + Parties
     standard: {
       hourlyRate: 100,
-      setupFee: 200,
+      setupFee: 100,
     },
   };
 
