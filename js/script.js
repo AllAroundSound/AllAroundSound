@@ -313,7 +313,7 @@ const faqData = {
   1: {
     title: "What do I bring?",
     answer:
-        "Not much, just make sure you have an available power outlet and most importantly make sure you have on your best dancing pants!"
+        "Not much, just make sure you have an available power outlet and most importantly make sure you have on your best pair of dancing pants!"
     },
 
   2: {
